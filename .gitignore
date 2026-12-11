@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Môi trường
+.venv/
+venv/
+.env
+
+# Hệ điều hành / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Bản nháp cá nhân — không đẩy lên repo
+*.local.md
+voice-profile.md

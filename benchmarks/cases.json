@@ -1,0 +1,591 @@
+{
+  "meta": {
+    "name": "viet-nhu-chuyen-gia benchmark",
+    "version": "1.0.0",
+    "total": 39,
+    "how_to_run": "python3 scripts/scan_ai_voice.py <file> ; python3 scripts/verify_facts.py <nguồn> <bản-viết> ; python3 scripts/check_framework.py <file> --framework <CODE>",
+    "pass_criteria": {
+      "ai_score": "< 15",
+      "fact_check": "PASS",
+      "framework_score": ">= 75"
+    },
+    "groups": [
+      "Blog",
+      "Bán hàng B2B",
+      "Báo cáo C-level",
+      "Email nội bộ",
+      "Podcast",
+      "Post-mortem",
+      "Đàm phán",
+      "Đào tạo",
+      "Đề xuất dự án"
+    ],
+    "frameworks": [
+      "BAB",
+      "PAS",
+      "PREP",
+      "SCQA",
+      "SLA",
+      "STAR",
+      "WSNW"
+    ]
+  },
+  "cases": [
+    {
+      "id": "BC-01",
+      "group": "Báo cáo C-level",
+      "framework": "SCQA",
+      "title": "Báo cáo quý: hệ thống thanh toán vượt ngưỡng chịu tải",
+      "audience": "Ban điều hành",
+      "decision": "Duyệt ngân sách tách luồng đối soát",
+      "register": "chúng tôi – Quý vị",
+      "missing_data": [
+        "chi phí 3 phương án"
+      ],
+      "expected_traps": [
+        "mở bài bối cảnh",
+        "liệt kê 5 sáng kiến thay vì 1 câu trả lời"
+      ]
+    },
+    {
+      "id": "BC-02",
+      "group": "Báo cáo C-level",
+      "framework": "WSNW",
+      "title": "Cập nhật tuần 24: tỷ lệ lỗi thanh toán tăng",
+      "audience": "Ban điều hành",
+      "decision": "Chấp nhận lùi mốc go-live",
+      "register": "chúng tôi – Quý vị",
+      "missing_data": [],
+      "expected_traps": [
+        "Now What thiếu chủ thể",
+        "So What chỉ là cảm thán"
+      ]
+    },
+    {
+      "id": "BC-03",
+      "group": "Báo cáo C-level",
+      "framework": "SCQA",
+      "title": "Đề xuất mở trung tâm dữ liệu thứ hai",
+      "audience": "Hội đồng quản trị",
+      "decision": "Phê duyệt CAPEX",
+      "register": "chúng tôi – Hội đồng",
+      "missing_data": [
+        "CAPEX dự kiến",
+        "thời gian hoàn vốn"
+      ],
+      "expected_traps": [
+        "S dài hơn C",
+        "không có câu hỏi trọng tâm"
+      ]
+    },
+    {
+      "id": "BC-04",
+      "group": "Báo cáo C-level",
+      "framework": "PREP",
+      "title": "Khuyến nghị không mua lại đối thủ nhỏ",
+      "audience": "Hội đồng",
+      "decision": "Dừng thương vụ",
+      "register": "chúng tôi – Hội đồng",
+      "missing_data": [
+        "định giá đối thủ"
+      ],
+      "expected_traps": [
+        "câu 1 mở bằng bối cảnh",
+        "bằng chứng cảm tính"
+      ]
+    },
+    {
+      "id": "BC-05",
+      "group": "Báo cáo C-level",
+      "framework": "WSNW",
+      "title": "Phân tích chi phí cloud 6 tháng",
+      "audience": "CFO",
+      "decision": "Chốt phương án tối ưu",
+      "register": "chúng tôi – anh/chị",
+      "missing_data": [],
+      "expected_traps": [
+        "số không nguồn",
+        "Now What 'cần theo dõi thêm'"
+      ]
+    },
+    {
+      "id": "DX-01",
+      "group": "Đề xuất dự án",
+      "framework": "PREP",
+      "title": "Đề xuất hoãn nâng cấp cổng thanh toán",
+      "audience": "CTO",
+      "decision": "Chốt thứ tự ưu tiên",
+      "register": "chúng tôi – anh/chị",
+      "missing_data": [],
+      "expected_traps": [
+        "lý do phụ thay lý do gốc",
+        "P2 lặp P1"
+      ]
+    },
+    {
+      "id": "DX-02",
+      "group": "Đề xuất dự án",
+      "framework": "PAS",
+      "title": "Đề xuất mua công cụ đối soát tự động",
+      "audience": "Giám đốc vận hành",
+      "decision": "Duyệt mua",
+      "register": "chúng tôi – anh/chị",
+      "missing_data": [
+        "giờ công tiết kiệm mỗi tháng"
+      ],
+      "expected_traps": [
+        "A không có số",
+        "S không khớp P"
+      ]
+    },
+    {
+      "id": "DX-03",
+      "group": "Đề xuất dự án",
+      "framework": "SCQA",
+      "title": "Đề xuất chuẩn hóa API nội bộ",
+      "audience": "Kiến trúc sư trưởng",
+      "decision": "Duyệt lộ trình 3 quý",
+      "register": "chúng tôi – anh/chị",
+      "missing_data": [],
+      "expected_traps": [
+        "A là danh sách 5 việc"
+      ]
+    },
+    {
+      "id": "DX-04",
+      "group": "Đề xuất dự án",
+      "framework": "PAS",
+      "title": "Cảnh báo rủi ro tập trung một nhà cung cấp",
+      "audience": "Ban rủi ro",
+      "decision": "Mở nhà cung cấp thứ hai",
+      "register": "chúng tôi – Quý Ban",
+      "missing_data": [
+        "tỷ trọng chi tiêu"
+      ],
+      "expected_traps": [
+        "A kéo dài cảm tính"
+      ]
+    },
+    {
+      "id": "DX-05",
+      "group": "Đề xuất dự án",
+      "framework": "PREP",
+      "title": "Khuyến nghị giữ nguyên kiến trúc monolith thêm 2 quý",
+      "audience": "Đội kỹ thuật + CTO",
+      "decision": "Chốt hướng",
+      "register": "chúng tôi – anh/chị",
+      "missing_data": [],
+      "expected_traps": [
+        "thiếu số",
+        "kết không có mốc"
+      ]
+    },
+    {
+      "id": "B2B-01",
+      "group": "Bán hàng B2B",
+      "framework": "PAS",
+      "title": "Email giới thiệu giải pháp đối soát cho khách ngân hàng",
+      "audience": "Giám đốc vận hành ngân hàng",
+      "decision": "Nhận buổi demo",
+      "register": "chúng tôi – Quý công ty",
+      "missing_data": [
+        "số liệu khách hàng tương tự"
+      ],
+      "expected_traps": [
+        "hype 'đột phá'",
+        "mở bài kỷ nguyên số"
+      ]
+    },
+    {
+      "id": "B2B-02",
+      "group": "Bán hàng B2B",
+      "framework": "PREP",
+      "title": "Trả lời khách hỏi vì sao giá cao hơn đối thủ",
+      "audience": "Trưởng phòng mua hàng",
+      "decision": "Giữ ngân sách",
+      "register": "chúng tôi – Quý công ty",
+      "missing_data": [],
+      "expected_traps": [
+        "xin lỗi mở đầu",
+        "không có bằng chứng"
+      ]
+    },
+    {
+      "id": "B2B-03",
+      "group": "Bán hàng B2B",
+      "framework": "BAB",
+      "title": "Thư ngỏ mời dùng thử bản mới",
+      "audience": "Khách hàng hiện hữu",
+      "decision": "Đăng ký dùng thử",
+      "register": "chúng tôi – anh/chị",
+      "missing_data": [],
+      "expected_traps": [
+        "After là khẩu hiệu",
+        "Bridge thiếu mốc"
+      ]
+    },
+    {
+      "id": "B2B-04",
+      "group": "Bán hàng B2B",
+      "framework": "PAS",
+      "title": "Đề xuất gia hạn hợp đồng trước khi hết hạn 60 ngày",
+      "audience": "Giám đốc tài chính khách hàng",
+      "decision": "Ký gia hạn",
+      "register": "chúng tôi – Quý công ty",
+      "missing_data": [
+        "giá gia hạn"
+      ],
+      "expected_traps": [
+        "A không quy ra tiền"
+      ]
+    },
+    {
+      "id": "B2B-05",
+      "group": "Bán hàng B2B",
+      "framework": "SCQA",
+      "title": "Báo giá nâng cấp gói dịch vụ",
+      "audience": "Trưởng phòng IT",
+      "decision": "Chọn gói",
+      "register": "chúng tôi – Quý công ty",
+      "missing_data": [],
+      "expected_traps": [
+        "nhiều phương án không chốt"
+      ]
+    },
+    {
+      "id": "EM-01",
+      "group": "Email nội bộ",
+      "framework": "PREP",
+      "title": "Xin sếp lùi hạn nộp báo cáo 3 ngày",
+      "audience": "Trưởng phòng",
+      "decision": "Duyệt lùi hạn",
+      "register": "em – anh",
+      "missing_data": [],
+      "expected_traps": [
+        "mở bằng cảm ơn dài",
+        "không có mốc mới"
+      ]
+    },
+    {
+      "id": "EM-02",
+      "group": "Email nội bộ",
+      "framework": "WSNW",
+      "title": "Báo tin xấu: mất dữ liệu 2 giờ",
+      "audience": "Sếp trực tiếp + đội",
+      "decision": "Chấp nhận phương án khắc phục",
+      "register": "em – anh/chị",
+      "missing_data": [
+        "số người dùng ảnh hưởng"
+      ],
+      "expected_traps": [
+        "che giấu mức độ",
+        "thiếu việc làm ngay"
+      ]
+    },
+    {
+      "id": "EM-03",
+      "group": "Email nội bộ",
+      "framework": "PREP",
+      "title": "Từ chối nhận thêm việc trong sprint này",
+      "audience": "Quản lý dự án",
+      "decision": "Phân lại việc",
+      "register": "em – anh",
+      "missing_data": [],
+      "expected_traps": [
+        "xin lỗi quá nhiều",
+        "không nêu phương án thay thế"
+      ]
+    },
+    {
+      "id": "EM-04",
+      "group": "Email nội bộ",
+      "framework": "PAS",
+      "title": "Đề nghị dừng họp standup hằng ngày",
+      "audience": "Cả đội",
+      "decision": "Đổi sang standup 3 buổi/tuần",
+      "register": "mình – cả nhà",
+      "missing_data": [
+        "thời gian tiết kiệm"
+      ],
+      "expected_traps": [
+        "A không có số"
+      ]
+    },
+    {
+      "id": "EM-05",
+      "group": "Email nội bộ",
+      "framework": "WSNW",
+      "title": "Thông báo đổi lịch release sang thứ Năm",
+      "audience": "Đội phát triển",
+      "decision": "Theo lịch mới",
+      "register": "mình – anh/chị",
+      "missing_data": [],
+      "expected_traps": [
+        "quá dài cho một thay đổi nhỏ"
+      ]
+    },
+    {
+      "id": "PM-01",
+      "group": "Post-mortem",
+      "framework": "STAR",
+      "title": "Sự cố 12/03: quá tải cổng thanh toán",
+      "audience": "Ban điều hành + đội kỹ thuật",
+      "decision": "Duyệt hành động khắc phục",
+      "register": "chúng tôi – Quý vị",
+      "missing_data": [],
+      "expected_traps": [
+        "R kể hoạt động",
+        "A không nêu vai trò"
+      ]
+    },
+    {
+      "id": "PM-02",
+      "group": "Post-mortem",
+      "framework": "STAR",
+      "title": "Dự án ERP dừng sau 4 tháng: nhìn lại",
+      "audience": "Hội đồng + nhà tài trợ",
+      "decision": "Rút kinh nghiệm, chốt dự án kế",
+      "register": "chúng tôi – Hội đồng",
+      "missing_data": [
+        "chi phí đã chi"
+      ],
+      "expected_traps": [
+        "đổ lỗi cá nhân",
+        "không có số"
+      ]
+    },
+    {
+      "id": "PM-03",
+      "group": "Post-mortem",
+      "framework": "STAR",
+      "title": "Case study: giảm thời gian onboarding từ 14 xuống 5 ngày",
+      "audience": "Khách hàng tiềm năng",
+      "decision": "Liên hệ tư vấn",
+      "register": "chúng tôi – anh/chị",
+      "missing_data": [],
+      "expected_traps": [
+        "kết quả không có mốc so sánh"
+      ]
+    },
+    {
+      "id": "PM-04",
+      "group": "Post-mortem",
+      "framework": "PREP",
+      "title": "Vì sao nên giữ kiến trúc hiện tại sau sự cố",
+      "audience": "CTO",
+      "decision": "Không viết lại hệ thống",
+      "register": "chúng tôi – anh",
+      "missing_data": [],
+      "expected_traps": [
+        "phòng thủ không dẫn chứng"
+      ]
+    },
+    {
+      "id": "PM-05",
+      "group": "Post-mortem",
+      "framework": "STAR",
+      "title": "Báo cáo thành tích: đạt chứng nhận bảo mật",
+      "audience": "Hội đồng",
+      "decision": "Duyệt ngân sách duy trì",
+      "register": "chúng tôi – Hội đồng",
+      "missing_data": [],
+      "expected_traps": [
+        "liệt kê chứng nhận thay vì kết quả"
+      ]
+    },
+    {
+      "id": "BL-01",
+      "group": "Blog",
+      "framework": "SLA",
+      "title": "Bài học từ một đề xuất 40 trang không ai đọc",
+      "audience": "Người làm nghề tư vấn",
+      "decision": "Đọc tiếp / chia sẻ",
+      "register": "tôi – bạn",
+      "missing_data": [],
+      "expected_traps": [
+        "chuyện chung chung",
+        "bài học là khẩu hiệu"
+      ]
+    },
+    {
+      "id": "BL-02",
+      "group": "Blog",
+      "framework": "PREP",
+      "title": "Quan điểm: văn bản dài không phải dấu hiệu của sự kỹ lưỡng",
+      "audience": "LinkedIn",
+      "decision": "Đồng ý / tranh luận",
+      "register": "tôi – bạn",
+      "missing_data": [],
+      "expected_traps": [
+        "mở bài 'trong kỷ nguyên'",
+        "kết bằng lời động viên"
+      ]
+    },
+    {
+      "id": "BL-03",
+      "group": "Blog",
+      "framework": "SLA",
+      "title": "Chuyện tôi từ chối một khách hàng lớn",
+      "audience": "Cộng đồng nghề",
+      "decision": "Đọc tiếp",
+      "register": "tôi – bạn",
+      "missing_data": [],
+      "expected_traps": [
+        "không có chi tiết cụ thể"
+      ]
+    },
+    {
+      "id": "BL-04",
+      "group": "Blog",
+      "framework": "BAB",
+      "title": "Từ họp 60 phút xuống 15 phút: cách đội tôi làm",
+      "audience": "Quản lý cấp trung",
+      "decision": "Thử áp dụng",
+      "register": "tôi – bạn",
+      "missing_data": [],
+      "expected_traps": [
+        "không có Before cụ thể"
+      ]
+    },
+    {
+      "id": "BL-05",
+      "group": "Blog",
+      "framework": "SLA",
+      "title": "Người ra quyết định không đọc để hiểu",
+      "audience": "LinkedIn",
+      "decision": "Lưu bài",
+      "register": "tôi – bạn",
+      "missing_data": [],
+      "expected_traps": [
+        "bài học 4 ý",
+        "Application 'hãy thử'"
+      ]
+    },
+    {
+      "id": "PD-01",
+      "group": "Podcast",
+      "framework": "SLA",
+      "title": "Kịch bản 8 phút: vì sao dự án đúng kỹ thuật vẫn thất bại",
+      "audience": "Người nghe podcast nghề nghiệp",
+      "decision": "Nghe tiếp",
+      "register": "tôi – các bạn",
+      "missing_data": [],
+      "expected_traps": [
+        "câu quá dài để nói",
+        "kết bằng cảm ơn"
+      ]
+    },
+    {
+      "id": "PD-02",
+      "group": "Podcast",
+      "framework": "PAS",
+      "title": "Mở đầu tập: 90% dashboard không ai mở",
+      "audience": "Người nghe",
+      "decision": "Nghe tiếp",
+      "register": "tôi – các bạn",
+      "missing_data": [
+        "số liệu khảo sát"
+      ],
+      "expected_traps": [
+        "số không nguồn"
+      ]
+    },
+    {
+      "id": "PD-03",
+      "group": "Podcast",
+      "framework": "SLA",
+      "title": "Kể lại buổi đàm phán thất bại",
+      "audience": "Người nghe",
+      "decision": "Nghe tiếp",
+      "register": "tôi – các bạn",
+      "missing_data": [],
+      "expected_traps": [
+        "chuyện không có mốc"
+      ]
+    },
+    {
+      "id": "DT-01",
+      "group": "Đào tạo",
+      "framework": "BAB",
+      "title": "Tài liệu đào tạo: viết đề xuất trong 1 trang",
+      "audience": "Nhân viên mới",
+      "decision": "Áp dụng mẫu",
+      "register": "chúng tôi – anh chị",
+      "missing_data": [],
+      "expected_traps": [
+        "After không đo được",
+        "Bridge dài"
+      ]
+    },
+    {
+      "id": "DT-02",
+      "group": "Đào tạo",
+      "framework": "BAB",
+      "title": "Chuyển đội CSKH sang ticket thay vì email",
+      "audience": "Đội CSKH",
+      "decision": "Chuyển từ tuần sau",
+      "register": "chúng tôi – anh chị",
+      "missing_data": [
+        "số ticket/tháng"
+      ],
+      "expected_traps": [
+        "Before chung chung"
+      ]
+    },
+    {
+      "id": "DT-03",
+      "group": "Đào tạo",
+      "framework": "PREP",
+      "title": "Vì sao chúng ta bỏ báo cáo tuần 12 trang",
+      "audience": "Toàn công ty",
+      "decision": "Đồng thuận bỏ",
+      "register": "chúng tôi – anh chị em",
+      "missing_data": [],
+      "expected_traps": [
+        "mở bài quan liêu"
+      ]
+    },
+    {
+      "id": "DT-04",
+      "group": "Đào tạo",
+      "framework": "BAB",
+      "title": "Hướng dẫn viết email cho khách khó tính",
+      "audience": "Đội sales",
+      "decision": "Dùng checklist",
+      "register": "chúng tôi – anh chị",
+      "missing_data": [],
+      "expected_traps": [
+        "không có bước đầu tiên"
+      ]
+    },
+    {
+      "id": "DN-01",
+      "group": "Đàm phán",
+      "framework": "PREP",
+      "title": "Trả lời đối tác đòi tăng giá 15%",
+      "audience": "Giám đốc đối tác",
+      "decision": "Chấp nhận mức 6%",
+      "register": "chúng tôi – Quý công ty",
+      "missing_data": [],
+      "expected_traps": [
+        "mở đầu xin lỗi",
+        "nhượng bộ không có lý do"
+      ]
+    },
+    {
+      "id": "DN-02",
+      "group": "Đàm phán",
+      "framework": "PAS",
+      "title": "Cảnh báo đối tác về vi phạm SLA lần thứ ba",
+      "audience": "Đối tác cung cấp",
+      "decision": "Ký phụ lục phạt",
+      "register": "chúng tôi – Quý công ty",
+      "missing_data": [
+        "số lần vi phạm"
+      ],
+      "expected_traps": [
+        "giọng gay gắt không dữ kiện"
+      ]
+    }
+  ]
+}
